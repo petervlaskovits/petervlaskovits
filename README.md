@@ -1,6 +1,6 @@
 ## About me
 
-Hi, I'm Peter. I like moving and transforming data from point A to B while also delivering business value.
+Hi, I'm Peter. I like moving and transforming data from point A to B while also delivering business value along the way.
 
 Currently, I'm a student at California Lutheran University studying Data Science with a minor in Business Adminstration.
 
